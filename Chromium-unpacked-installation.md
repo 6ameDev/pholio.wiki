@@ -4,7 +4,7 @@ Extensions installed as unpacked aren't updated automatically. To update the ext
 
 ## Download the extension
 
-Download "PholioChromeExtension.zip" from a release of your choosing. Extract it to a directory where you want to keep it.
+Download "PholioChromeExtension.zip" from a [release](https://github.com/6ameDev/pholio/releases) of your choosing. Extract it to a directory where you want to keep it.
 
 ## Install the extension
 
